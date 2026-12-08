@@ -1,0 +1,46 @@
+SCHULTER-MRT ALS APP (PWA)
+==========================
+
+Inhalt dieses Ordners
+- index.html           die App (alle Texte und Bilder sind darin enthalten)
+- manifest.webmanifest Name, Farben und Symbole der App
+- sw.js                sorgt dafür, dass die App auch offline läuft
+- icon-192.png, icon-512.png, apple-touch-icon.png   App-Symbole
+
+Wichtig: Die App funktioniert nicht, wenn du index.html nur aus den Dateien
+auf dem Handy oder Computer öffnest. Sie muss unter einer https-Adresse
+im Internet liegen. Das geht kostenlos, zum Beispiel so:
+
+WEG A: Netlify (am einfachsten, ohne Programmieren)
+1. Entpacke die ZIP-Datei auf dem Computer.
+2. Öffne https://app.netlify.com/drop im Browser.
+3. Ziehe den entpackten Ordner (nicht die ZIP-Datei) in das Feld.
+4. Du bekommst eine Adresse wie https://irgendein-name.netlify.app.
+5. Lege ein kostenloses Konto an und übernimm die Seite ("claim"),
+   sonst wird sie nach kurzer Zeit wieder gelöscht.
+
+WEG B: GitHub Pages
+1. Lege auf github.com ein kostenloses Konto und ein neues Repository an.
+2. Lade alle Dateien aus diesem Ordner hoch ("Add file" > "Upload files").
+3. Gehe zu Settings > Pages, wähle den Branch "main" und den Ordner "/ (root)".
+4. Nach ein bis zwei Minuten steht die Adresse dort.
+
+(Die Menüs der Anbieter können sich ändern. Die Schritte sind sinngemäß.)
+
+AUFS HANDY
+1. Öffne die Adresse auf dem Handy und lade die Seite einmal komplett,
+   während du online bist.
+2. iPhone (Safari): Teilen-Symbol > "Zum Home-Bildschirm".
+   Android (Chrome): Menü (drei Punkte) > "App installieren" oder
+   "Zum Startbildschirm hinzufügen".
+3. Starte die App danach über das neue Symbol. Zum Test: Flugmodus an
+   und die App öffnen. Sie sollte weiter funktionieren.
+
+HINWEISE
+- Jeder, der die Adresse kennt, kann die App öffnen. Im Netz kann man sie
+  auch finden. Die App enthält Bilder aus fremden Quellen. Kläre die Rechte,
+  bevor du die Adresse weitergibst oder veröffentlichst.
+- Die Schriftart wird beim ersten Laden aus dem Internet geholt. Ohne
+  Internet nutzt die App eine Systemschrift.
+- Änderungen an index.html: danach in sw.js die Versionsnummer erhöhen
+  (zum Beispiel v1 auf v2) und alles neu hochladen.
